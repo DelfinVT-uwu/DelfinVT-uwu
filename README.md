@@ -1,6 +1,6 @@
 <img src="./Pi%C3%B1a.png" align="right" width="130" alt="" />
 
-I write code in Nim, C, Rust and Python, and I'm into cyber intelligence, malware analysis and purple teaming.
+Cybersecurity engineering student with a physics-and-math background. I study quantum mechanics on my own, I love chemistry, and I write code in Nim, C, Rust and Python. My focus is cyber intelligence, malware analysis, purple teaming and post-quantum cryptography.
 
 If you're working on a project and want a hand, I'm happy to help. Open source is even better. I do it for the love of the craft.
 
