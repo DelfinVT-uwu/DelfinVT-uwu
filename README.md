@@ -1,13 +1,12 @@
-<img src="./Piña.png" align="right" width="130" alt="" />
+<img src="./Pi%C3%B1a.png" align="right" width="130" alt="" />
 
-Estudiante de Ingeniería en Ciberseguridad (Universidad Veracruzana). Veracruz, México.
+Desarrollo en Nim, C, Rust y Python, y me interesan la ciberinteligencia, el análisis de malware y el purple team.
 
-Investigo infraestructura maliciosa, analizo malware con ingeniería inversa y desarrollo herramientas en Nim, C, Rust y Python.
+Si estás con un proyecto y quieres ayuda, cuenta conmigo sin problema. Si es open source, mejor. Lo hago por amor al arte.
 
 ```text
-intereses   ciberinteligencia · análisis de malware · SOC · purple team
 lenguajes   nim · c · rust · python · asm x86-64
-busco       prácticas o puesto junior, 100 % remoto
+idiomas     español · luxemburgués básico · inglés técnico (solo leído y escrito)
 ```
 
 <br clear="right" />
