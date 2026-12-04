@@ -1,6 +1,6 @@
 <img src="./Pi%C3%B1a.png" align="right" width="130" alt="" />
 
-Desarrollo en Nim, C, Rust y Python, y me interesan la ciberinteligencia, el análisis de malware y el purple team.
+Desarrollo en Nim, C++, C, Rust y Python, y me interesan la ciberinteligencia, el análisis de malware y el purple team.
 
 Si estás con un proyecto y quieres ayuda, cuenta conmigo sin problema. Si es open source, mejor. Lo hago por amor al arte.
 
