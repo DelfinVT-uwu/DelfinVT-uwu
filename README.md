@@ -5,7 +5,7 @@ Desarrollo en Nim, C++, C, Rust y Python, y me interesan la ciberinteligencia, e
 Si estás con un proyecto y quieres ayuda, cuenta conmigo sin problema. Si es open source, mejor. Lo hago por amor al arte.
 
 ```text
-lenguajes   nim · c · rust · python · asm x86-64
+lenguajes   nim · c++ · c · rust · python · asm x86-64
 idiomas     español · luxemburgués básico · inglés técnico (solo leído y escrito)
 ```
 
