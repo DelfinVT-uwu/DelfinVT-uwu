@@ -1,22 +1,22 @@
 <img src="./Pi%C3%B1a.png" align="right" width="130" alt="" />
 
-Desarrollo en Nim, C++, C, Rust y Python, y me interesan la ciberinteligencia, el análisis de malware y el purple team.
+I write code in Nim, C, Rust and Python, and I'm into cyber intelligence, malware analysis and purple teaming.
 
-Si estás con un proyecto y quieres ayuda, cuenta conmigo sin problema. Si es open source, mejor. Lo hago por amor al arte.
+If you're working on a project and want a hand, I'm happy to help. Open source is even better. I do it for the love of the craft.
 
 ```text
-lenguajes   nim · c++ · c · rust · python · asm x86-64
-idiomas     español · luxemburgués básico · inglés técnico (solo leído y escrito)
+languages   nim · c · rust · python · x86-64 asm
+spoken      spanish (native) · luxembourgish (basic) · english (technical, reading and writing only)
 ```
 
 <br clear="right" />
 
-#### Proyectos
+#### Projects
 
-- **[Bouncer](https://github.com/DelfinVT-uwu/bouncer)** — librería de validación de datos no confiables en Nim (`nimble install bouncer`)
-- **Aegis Runtime** — runtime en C23 / Rust / Nim que repara fallos SIGSEGV y SIGFPE en tiempo de ejecución
-- **Leviathan** — monitoreo de vulnerabilidades en infraestructura expuesta, con OSINT y fuentes en Tor
+- **[Bouncer](https://github.com/DelfinVT-uwu/bouncer)** — untrusted-data validation library for Nim (`nimble install bouncer`)
+- **Aegis Runtime** — C23 / Rust / Nim runtime that repairs SIGSEGV and SIGFPE faults at run time
+- **Leviathan** — vulnerability monitoring for exposed infrastructure, with OSINT and Tor sources
 
-#### Contacto
+#### Contact
 
 DelfinVT@proton.me
