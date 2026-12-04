@@ -1,27 +1,23 @@
-<img src="./Piña.png" align="right" width="130" alt="delfin" />
+<img src="./Piña.png" align="right" width="130" alt="" />
 
-### delfin
+Estudiante de Ingeniería en Ciberseguridad (Universidad Veracruzana). Veracruz, México.
 
-Security researcher and low-level developer. I take binaries apart, write code
-close to the metal, and stream while I'm at it.
+Investigo infraestructura maliciosa, analizo malware con ingeniería inversa y desarrollo herramientas en Nim, C, Rust y Python.
 
 ```text
-user     delfin
-role     security researcher · low-level dev · vtuber
-system   arch · hyprland · fish
-focus    malware analysis · threat emulation · vr tooling
-langs    c · c++ · rust · nim · go · python · c# · asm
-status   reading disassembly
+intereses   ciberinteligencia · análisis de malware · SOC · purple team
+lenguajes   nim · c · rust · python · asm x86-64
+busco       prácticas o puesto junior, 100 % remoto
 ```
 
 <br clear="right" />
 
-#### Working on
+#### Proyectos
 
-- **Leviathan** — framework for security research and threat emulation · Nim / C++ / Python
-- **MedArch OS** — Linux for medical hardware that has to run on very little · Rust / C
-- **DolphinXVR** — open-source SteamVR overlay · Rust / Tauri
+- **[Bouncer](https://github.com/DelfinVT-uwu/bouncer)** — librería de validación de datos no confiables en Nim (`nimble install bouncer`)
+- **Aegis Runtime** — runtime en C23 / Rust / Nim que repara fallos SIGSEGV y SIGFPE en tiempo de ejecución
+- **Leviathan** — monitoreo de vulnerabilidades en infraestructura expuesta, con OSINT y fuentes en Tor
 
-#### Elsewhere
+#### Contacto
 
-[Twitter](https://twitter.com/DelfinExe) · [YouTube](https://www.youtube.com/@DelfinVT) · [Instagram](https://www.instagram.com/delfin.404/) · [TikTok](https://www.tiktok.com/@delfin.404) · [DelfinVT@proton.me](mailto:DelfinVT@proton.me)
+DelfinVT@proton.me
